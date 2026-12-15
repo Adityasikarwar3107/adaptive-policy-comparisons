@@ -1,0 +1,21 @@
+{
+  "v3_log_discrepancy": {
+    "adaptive": 6.661338147750937e-16,
+    "fixed": 1.2523315717771766e-13
+  },
+  "v3_checkpoints": 30,
+  "A": {
+    "row_counts": {
+      "accepted": 2928
+    },
+    "max_repeat_discrepancy": 0.0,
+    "anchor": []
+  },
+  "B": {
+    "row_counts": {
+      "accepted": 11712
+    },
+    "max_repeat_discrepancy": 0.0,
+    "anchor": []
+  }
+}

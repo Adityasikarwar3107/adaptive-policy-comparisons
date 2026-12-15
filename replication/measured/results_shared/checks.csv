@@ -1,0 +1,17 @@
+cell,kind,family,H,k,g,nominal_eta,actual_eta,in_tube,sign,D,nominal_shift,directed_shift,a,c,d,true_gap,b_exact,legal_masks,legal_B_target_masks
+hard_pair_restricted_H8_k4_eta0.000,hard_pair,restricted,8,4,0.1,0.0,0.0,True,-1,20,0.05,0.05,0.55,0.45,0.45,-0.1,0 0 0 0 1 1 1 1,163,0
+hard_pair_restricted_H8_k4_eta0.000,hard_pair,restricted,8,4,0.1,0.0,0.0,True,1,20,0.05,0.05,0.45,0.55,0.55,0.1,0 0 0 0 1 1 1 1,163,0
+hard_pair_restricted_H8_k4_eta0.005,hard_pair,restricted,8,4,0.1,0.005,0.005,True,-1,20,0.018,0.018,0.518,0.482,0.418,-0.1,0 0 0 0 1 1 1 1,163,0
+hard_pair_restricted_H8_k4_eta0.005,hard_pair,restricted,8,4,0.1,0.005,0.005,True,1,20,0.018,0.018,0.482,0.518,0.582,0.1,0 0 0 0 1 1 1 1,163,0
+hard_pair_restricted_H8_k4_eta0.006,hard_pair,restricted,8,4,0.1,0.006,0.006,True,-1,20,0.0116,0.0116,0.5116,0.4884,0.4116,-0.1,0 0 0 0 1 1 1 1,163,0
+hard_pair_restricted_H8_k4_eta0.006,hard_pair,restricted,8,4,0.1,0.006,0.006,True,1,20,0.0116,0.0116,0.4884,0.5116,0.5884,0.1,0 0 0 0 1 1 1 1,163,0
+hard_pair_flexible_H8_k4_eta0.000,hard_pair,flexible,8,4,0.1,0.0,0.0,True,-1,13,0.05,0.05,0.55,0.45,0.45,-0.1,0 0 0 0 1 1 0 1,163,0
+hard_pair_flexible_H8_k4_eta0.000,hard_pair,flexible,8,4,0.1,0.0,0.0,True,1,13,0.05,0.05,0.45,0.55,0.55,0.1,0 0 0 0 1 1 0 1,163,0
+hard_pair_flexible_H8_k4_eta0.005,hard_pair,flexible,8,4,0.1,0.005,0.005,True,-1,13,0.0007692307692307692,0.0007692307692307692,0.5007692307692307,0.49923076923076926,0.40076923076923077,-0.1,0 0 0 0 1 1 0 1,163,0
+hard_pair_flexible_H8_k4_eta0.005,hard_pair,flexible,8,4,0.1,0.005,0.005,True,1,13,0.0007692307692307692,0.0007692307692307692,0.49923076923076926,0.5007692307692307,0.5992307692307692,0.1,0 0 0 0 1 1 0 1,163,0
+hard_pair_flexible_H8_k4_eta0.006,hard_pair,flexible,8,4,0.1,0.006,0.005078125,True,-1,13,0.0,0.0,0.5,0.5,0.4,-0.1,0 0 0 0 1 1 0 1,163,0
+hard_pair_flexible_H8_k4_eta0.006,hard_pair,flexible,8,4,0.1,0.006,0.005078125,True,1,13,0.0,0.0,0.5,0.5,0.6,0.1,0 0 0 0 1 1 0 1,163,0
+cancellation_flexible_H6_k2_eta0.000,cancellation,flexible,6,2,0.1,0.0,0.0,True,-1,0,0.0,0.0,0.5,0.5,0.4,-0.1,0 0 1 14/15 1/15 1,22,0
+cancellation_flexible_H6_k2_eta0.000,cancellation,flexible,6,2,0.1,0.0,0.0,True,1,0,0.0,0.0,0.5,0.5,0.6,0.1,0 0 1 14/15 1/15 1,22,0
+misspecified_restricted_H8_k4_eta0.005,misspecified,restricted,8,4,0.1,0.005,0.010625,False,-1,20,0.018,-0.018,0.482,0.518,0.382,-0.1,0 0 0 0 1 1 1 1,163,0
+misspecified_restricted_H8_k4_eta0.005,misspecified,restricted,8,4,0.1,0.005,0.010625,False,1,20,0.018,-0.018,0.518,0.482,0.618,0.1,0 0 0 0 1 1 1 1,163,0

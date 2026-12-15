@@ -1,0 +1,31 @@
+{
+  "mode": "production",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "torch": "2.11.0+cu130",
+  "scipy": "1.16.3",
+  "device": "cuda",
+  "cuda": "13.0",
+  "sizes": [
+    1081,
+    8349
+  ],
+  "seeds": [
+    1729,
+    2729,
+    3729,
+    4729,
+    5729
+  ],
+  "device_name": "Tesla T4",
+  "reps_per_seed": 10000,
+  "csv_sha256": {
+    "checks.csv": "d38c51fc6b36d2cb01eb428e86eee4b42959116787e886e643c6a67a8f296b25",
+    "summary.csv": "8ea379492648803d6f1ce124c09f6d4bccffe79e65e8f8a006a6c4becf16fc58",
+    "by_seed.csv": "dac98fa072c2a07a3895e3f484fbb12122788cadb6bf8e1dde8e8b7772334964"
+  },
+  "script_sha256": {
+    "extended_gpu.py": "ba555af8f125c2e6eb795a9112ef8132b19789d23aae0bff3552059af48261b8",
+    "threshold_gpu.py": "1ac70e2a27361446c41d7f7cf3ada89ec0611ac6d91c955058d8bb4b55c1f90b"
+  }
+}

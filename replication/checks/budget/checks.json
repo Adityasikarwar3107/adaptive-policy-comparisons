@@ -1,0 +1,17 @@
+{
+  "direct_checks": 7008,
+  "max_abs_difference": 1.1879386363489175e-14,
+  "numpy": "2.1.3",
+  "scipy": "1.16.3",
+  "smoke": false,
+  "cells": 492,
+  "comparisons": 3936,
+  "rare": 24,
+  "grid_points": 65,
+  "elapsed_s": 19.714,
+  "sha256": {
+    "frontier.csv": "6641c3f4d813ca8a3f7415cd9bcb5372bb1b988bcbc634f6eb2da3d914c815e2",
+    "comparators.csv": "2e0c53da30f40b21529b8b400831fd956a7a16a0115981b15c00e50729cee0ca",
+    "rare.csv": "a42746a95b73745c115c0929c5d2eb2bcf73237ec68b9820f00a91b55b8c2d29"
+  }
+}

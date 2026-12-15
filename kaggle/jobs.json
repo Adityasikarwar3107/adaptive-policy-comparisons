@@ -1,0 +1,110 @@
+{
+  "original_release": {
+    "file": "replication/SHA256.json",
+    "sha256": "8a3974a40c62918d15aa6cb8ee0810d20f06d7cf7c1042d6ff300e01a84d605f",
+    "bytes": 9597
+  },
+  "kaggle_version": 1,
+  "jobs": {
+    "baseline": {
+      "notebook": {
+        "file": "kaggle/baseline.ipynb",
+        "sha256": "e0a948cdc7b711b57912157341122f256f71533c36e0fb7eb860b8184898f108",
+        "bytes": 120441
+      },
+      "archive": {
+        "file": "kaggle/outputs/V3_complete_v3_gff2u0ut.zip",
+        "sha256": "bad890f88c6a80cb242022e556380aa82abe6411cd1e33a5b4e30bad260fa120",
+        "bytes": 411003
+      },
+      "pilot": false,
+      "internet": true,
+      "gpu": true
+    },
+    "frontier": {
+      "notebook": {
+        "file": "kaggle/frontier.ipynb",
+        "sha256": "ef2acf4a0bd23b736d6106c7ea36559d2f058d2267c04e0c3a133c932182ca12",
+        "bytes": 34329
+      },
+      "archive": {
+        "file": "replication/output/kaggle_v4/runs/frontier/frontier.zip",
+        "sha256": "ae78dda1a6c3bc82296a9d4b54b0cb5c64ad7cc6ce1f2b3a1bff18c48fd926d6",
+        "bytes": 10615049
+      },
+      "pilot": false,
+      "internet": false,
+      "gpu": false
+    },
+    "validation": {
+      "notebook": {
+        "file": "kaggle/validation.ipynb",
+        "sha256": "225e788f90d176aaceab4b91d6df8a1a9b38853d2a4a406ba452345b881f2aaf",
+        "bytes": 51056
+      },
+      "archive": {
+        "file": "kaggle/outputs/validation.zip",
+        "sha256": "081e305d88b8b783a01b46d905999b84a60c2df3a3d01578bf0e5cc8c5f1d7e0",
+        "bytes": 844614
+      },
+      "pilot": false,
+      "internet": false,
+      "gpu": false
+    },
+    "reliability": {
+      "notebook": {
+        "file": "kaggle/reliability.ipynb",
+        "sha256": "ee948045de0115cd0fa02837d73350332564df6605a939b4287b98b9fb0c0247",
+        "bytes": 14504
+      },
+      "archive": {
+        "file": "replication/output/kaggle_v4/runs/reliability/reliability.zip",
+        "sha256": "cd32988770554e58f1c963f7a04d9c5d3bcd01058de64867a7c7a0be1aa11564",
+        "bytes": 9070827
+      },
+      "pilot": false,
+      "internet": false,
+      "gpu": true,
+      "seconds": 30900.741792707,
+      "status": "time_budget",
+      "rows": 220573,
+      "wide_rows": 0,
+      "short_recursion_checks": 552
+    },
+    "ablation": {
+      "notebook": {
+        "file": "kaggle/ablation.ipynb",
+        "sha256": "e3211b0e2e491432fc516f90892409b5c3cd2947709dba1d05461e3351965b6e",
+        "bytes": 14515
+      },
+      "archive": {
+        "file": "replication/output/kaggle_v4/runs/ablation/ablation.zip",
+        "sha256": "5769b085cb8a12d6e871f9fcbe787839f1f831e1f989864972248115762c416e",
+        "bytes": 36547429
+      },
+      "pilot": false,
+      "internet": false,
+      "gpu": true,
+      "seconds": 30900.403026901,
+      "status": "time_budget",
+      "rows": 692872,
+      "wide_rows": 0,
+      "short_recursion_checks": 1728
+    },
+    "pilot": {
+      "notebook": {
+        "file": "kaggle/pilot.ipynb",
+        "sha256": "4e3ca8ba66bfdf780b4a1ad1e3a193a019e9ad3881a57818a7e31b27ecd47707",
+        "bytes": 14239
+      },
+      "archive": {
+        "file": "kaggle/outputs/pilot.zip",
+        "sha256": "b9000489b5b8ffc4042bbf3c6c50b876c015168cf7e50086260d0b00443b06c0",
+        "bytes": 600636
+      },
+      "pilot": true,
+      "internet": false,
+      "gpu": true
+    }
+  }
+}

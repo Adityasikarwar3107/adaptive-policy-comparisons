@@ -1,0 +1,8 @@
+# Byte preservation is needed for the published SHA-256 manifests.
+* -text
+*.zip binary
+*.gz binary
+*.ipynb -text
+*.csv -text
+*.svg -text
+

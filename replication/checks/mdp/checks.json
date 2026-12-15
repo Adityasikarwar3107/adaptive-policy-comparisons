@@ -1,0 +1,12 @@
+{
+  "cases": 64,
+  "risk_rows": 3840,
+  "exact_tie_exclusions": [],
+  "raw_likelihood_checks": 12,
+  "elapsed_s": 11.975,
+  "sha256": {
+    "design.json": "e7314dbbb5137a94e6285236190d43ecd166a6374a4acfc2df26f74223bd7524",
+    "summary.csv": "7deee5796cd6741531e017b792d684dc279e6f39621ed94afd3e19773b9add07",
+    "risks.csv": "dd6253f5d1bc834204633497a9c5e25862f0a17483331331c06a998d3a216a7d"
+  }
+}
